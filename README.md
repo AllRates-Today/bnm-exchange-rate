@@ -32,37 +32,37 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-04 by Bank Negara Malaysia — 27 rates. Updated 2026-12-04.</summary>
+<summary>Table as text: published 2026-12-07 by Bank Negara Malaysia — 27 rates. Updated 2026-12-07.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | MYR | middle | 1.141048 |
-| AUD | MYR | middle | 2.7687 |
-| BND | MYR | middle | 3.2357 |
-| CAD | MYR | middle | 2.9381 |
-| CHF | MYR | middle | 4.9216 |
-| CNY | MYR | middle | 0.6287 |
-| EGP | MYR | middle | 0.0779 |
-| EUR | MYR | middle | 4.5318 |
-| GBP | MYR | middle | 5.4315 |
-| HKD | MYR | middle | 0.534881 |
-| IDR | MYR | middle | 0.000228 |
-| INR | MYR | middle | 0.045134 |
-| JPY | MYR | middle | 0.026059 |
-| KHR | MYR | middle | 0.001025 |
-| KRW | MYR | middle | 0.003184 |
-| MMK | MYR | middle | 0.002001 |
-| NPR | MYR | middle | 0.028209 |
-| NZD | MYR | middle | 2.2595 |
-| PHP | MYR | middle | 0.065499 |
-| PKR | MYR | middle | 0.015169 |
-| SAR | MYR | middle | 1.11644 |
-| SGD | MYR | middle | 3.2355 |
-| THB | MYR | middle | 0.123327 |
-| TWD | MYR | middle | 0.126996 |
-| USD | MYR | middle | 4.1905 |
-| VND | MYR | middle | 0.00016 |
-| XDR | MYR | middle | 5.6022 |
+| AED | MYR | middle | 1.137205 |
+| AUD | MYR | middle | 2.7498 |
+| BND | MYR | middle | 3.2236 |
+| CAD | MYR | middle | 2.935 |
+| CHF | MYR | middle | 4.8954 |
+| CNY | MYR | middle | 0.6263 |
+| EGP | MYR | middle | 0.0774 |
+| EUR | MYR | middle | 4.52 |
+| GBP | MYR | middle | 5.4238 |
+| HKD | MYR | middle | 0.53305 |
+| IDR | MYR | middle | 0.000227 |
+| INR | MYR | middle | 0.044952 |
+| JPY | MYR | middle | 0.025956 |
+| KHR | MYR | middle | 0.001021 |
+| KRW | MYR | middle | 0.003177 |
+| MMK | MYR | middle | 0.001995 |
+| NPR | MYR | middle | 0.028093 |
+| NZD | MYR | middle | 2.2463 |
+| PHP | MYR | middle | 0.065059 |
+| PKR | MYR | middle | 0.015119 |
+| SAR | MYR | middle | 1.112769 |
+| SGD | MYR | middle | 3.2236 |
+| THB | MYR | middle | 0.122568 |
+| TWD | MYR | middle | 0.126496 |
+| USD | MYR | middle | 4.1765 |
+| VND | MYR | middle | 0.000161 |
+| XDR | MYR | middle | 5.576 |
 
 </details>
 
