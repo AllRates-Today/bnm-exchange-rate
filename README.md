@@ -32,37 +32,37 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-16 by Bank Negara Malaysia — 27 rates. Updated 2026-12-16.</summary>
+<summary>Table as text: published 2026-12-17 by Bank Negara Malaysia — 27 rates. Updated 2026-12-17.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | MYR | middle | 1.13775 |
-| AUD | MYR | middle | 2.6855 |
-| BND | MYR | middle | 3.2107 |
-| CAD | MYR | middle | 2.8934 |
-| CHF | MYR | middle | 4.8026 |
-| CNY | MYR | middle | 0.6228 |
-| EGP | MYR | middle | 0.077 |
-| EUR | MYR | middle | 4.489 |
-| GBP | MYR | middle | 5.3579 |
-| HKD | MYR | middle | 0.533414 |
+| AED | MYR | middle | 1.140473 |
+| AUD | MYR | middle | 2.6836 |
+| BND | MYR | middle | 3.2124 |
+| CAD | MYR | middle | 2.8959 |
+| CHF | MYR | middle | 4.8008 |
+| CNY | MYR | middle | 0.6237 |
+| EGP | MYR | middle | 0.0773 |
+| EUR | MYR | middle | 4.4731 |
+| GBP | MYR | middle | 5.3489 |
+| HKD | MYR | middle | 0.534704 |
 | IDR | MYR | middle | 0.000227 |
-| INR | MYR | middle | 0.045389 |
-| JPY | MYR | middle | 0.025801 |
-| KHR | MYR | middle | 0.001022 |
-| KRW | MYR | middle | 0.003091 |
-| MMK | MYR | middle | 0.001996 |
-| NPR | MYR | middle | 0.028368 |
-| NZD | MYR | middle | 2.2351 |
-| PHP | MYR | middle | 0.065264 |
-| PKR | MYR | middle | 0.015129 |
-| SAR | MYR | middle | 1.113421 |
-| SGD | MYR | middle | 3.2107 |
-| THB | MYR | middle | 0.123006 |
-| TWD | MYR | middle | 0.126163 |
-| USD | MYR | middle | 4.1785 |
+| INR | MYR | middle | 0.045366 |
+| JPY | MYR | middle | 0.025831 |
+| KHR | MYR | middle | 0.001026 |
+| KRW | MYR | middle | 0.003103 |
+| MMK | MYR | middle | 0.002001 |
+| NPR | MYR | middle | 0.028353 |
+| NZD | MYR | middle | 2.2302 |
+| PHP | MYR | middle | 0.065289 |
+| PKR | MYR | middle | 0.01514 |
+| SAR | MYR | middle | 1.116204 |
+| SGD | MYR | middle | 3.2124 |
+| THB | MYR | middle | 0.123155 |
+| TWD | MYR | middle | 0.126633 |
+| USD | MYR | middle | 4.1885 |
 | VND | MYR | middle | 0.00016 |
-| XDR | MYR | middle | 5.5576 |
+| XDR | MYR | middle | 5.5625 |
 
 </details>
 
