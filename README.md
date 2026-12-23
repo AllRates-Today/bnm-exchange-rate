@@ -32,37 +32,37 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-22 by Bank Negara Malaysia — 27 rates. Updated 2026-12-22.</summary>
+<summary>Table as text: published 2026-12-23 by Bank Negara Malaysia — 27 rates. Updated 2026-12-23.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | MYR | middle | 1.139111 |
-| AUD | MYR | middle | 2.7122 |
-| BND | MYR | middle | 3.2136 |
-| CAD | MYR | middle | 2.9111 |
-| CHF | MYR | middle | 4.8292 |
-| CNY | MYR | middle | 0.6237 |
+| AED | MYR | middle | 1.13663 |
+| AUD | MYR | middle | 2.7101 |
+| BND | MYR | middle | 3.2073 |
+| CAD | MYR | middle | 2.9078 |
+| CHF | MYR | middle | 4.8246 |
+| CNY | MYR | middle | 0.6224 |
 | EGP | MYR | middle | 0.0776 |
-| EUR | MYR | middle | 4.4713 |
-| GBP | MYR | middle | 5.3384 |
-| HKD | MYR | middle | 0.534032 |
-| IDR | MYR | middle | 0.000227 |
-| INR | MYR | middle | 0.045227 |
-| JPY | MYR | middle | 0.025874 |
+| EUR | MYR | middle | 4.4613 |
+| GBP | MYR | middle | 5.3315 |
+| HKD | MYR | middle | 0.53274 |
+| IDR | MYR | middle | 0.000226 |
+| INR | MYR | middle | 0.044909 |
+| JPY | MYR | middle | 0.025826 |
 | KHR | MYR | middle | 0.001022 |
 | KRW | MYR | middle | 0.003121 |
-| MMK | MYR | middle | 0.001998 |
-| NPR | MYR | middle | 0.028267 |
-| NZD | MYR | middle | 2.2426 |
-| PHP | MYR | middle | 0.065136 |
-| PKR | MYR | middle | 0.01513 |
-| SAR | MYR | middle | 1.115317 |
-| SGD | MYR | middle | 3.2136 |
-| THB | MYR | middle | 0.122459 |
-| TWD | MYR | middle | 0.126409 |
-| USD | MYR | middle | 4.1835 |
+| MMK | MYR | middle | 0.001994 |
+| NPR | MYR | middle | 0.028068 |
+| NZD | MYR | middle | 2.2423 |
+| PHP | MYR | middle | 0.064996 |
+| PKR | MYR | middle | 0.015094 |
+| SAR | MYR | middle | 1.112948 |
+| SGD | MYR | middle | 3.2073 |
+| THB | MYR | middle | 0.122383 |
+| TWD | MYR | middle | 0.125977 |
+| USD | MYR | middle | 4.1745 |
 | VND | MYR | middle | 0.00016 |
-| XDR | MYR | middle | 5.5593 |
+| XDR | MYR | middle | 5.5461 |
 
 </details>
 
